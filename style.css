@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+}
+ul,ol{
+    list-style-type: none;
+
+}
+a{
+    text-decoration: none;
+}
+body{
+    font-family: serif;
+}
+.container{
+    margin: auto;
+    width: 1152px;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+} 
+/*====================*/
+#counter{
+    height:100vh;
+    background-color:antiquewhite;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center;
+}
+h2{
+   margin-bottom: 20px;
+   font-size: 40px;
+}
+#counter input{
+    padding: 15px;
+    border-radius: 50px;
+    border:none;
+    font-size: 20px;
+    text-align:  center;
+}
+#counter input:focus{
+    outline: none;
+}
+#counter button{
+    padding:10px 20px;
+    border-radius: 50px;
+    border:none;
+    border: 2px solid #fff;
+    color:black;
+    background-color:transparent;
+    font-size:20px;
+    cursor: pointer;
+}
+#counter button:hover{
+    background-color: #fff;
+    color: #000;
+
+
+}
